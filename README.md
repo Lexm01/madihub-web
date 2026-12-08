@@ -20,11 +20,7 @@ El contacto es un enlace de correo. No hace falta la clave de Brevo.
 
 ## Cómo se publica
 
-Los pasos que faltan, en el panel de Cloudflare, están en `PUBLICAR.md`.
-
-
-Cloudflare Pages, proyecto `madihub-web`, conectado a este repositorio.
-La rama `main` es la que sale a internet.
+La página ya se ve en `madihub.com` y en `www.madihub.com`. En Cloudflare el proyecto se llama `aged-snow-af8a`. Se subieron los archivos a mano. GitHub todavía no publica solo. Los detalles están en `PUBLICAR.md`.
 
 El repositorio es público. En la cuenta gratuita de GitHub, solo así se puede cerrar `main`. La app sigue en el repositorio privado `QUEDAMOS`.
 
