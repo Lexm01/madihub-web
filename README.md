@@ -23,7 +23,9 @@ El contacto es un enlace de correo. No hace falta la clave de Brevo.
 Cloudflare Pages, proyecto `madihub-web`, conectado a este repositorio.
 La rama `main` es la que sale a internet.
 
-GitHub no dejó proteger `main` en este repositorio privado (la cuenta gratuita responde que no puede). Por eso, cuando invites a alguien, no le des permiso de administrador. Si le das escritura, esa persona puede publicar directo en `main`. Lo más seguro en este plan es que te envíe los cambios y tú los pongas en `main`.
+El repositorio es público. En la cuenta gratuita de GitHub, solo así se puede cerrar `main`. La app sigue en el repositorio privado `QUEDAMOS`.
+
+`main` exige un pull request para quien no sea el administrador. Tú puedes publicar. Quien colabore no. No le des permiso de administrador.
 
 ## Si alguien más va a editar el sitio
 
