@@ -21,7 +21,9 @@ El contacto es un enlace de correo. No hace falta la clave de Brevo.
 ## Cómo se publica
 
 Cloudflare Pages, proyecto `madihub-web`, conectado a este repositorio.
-La rama `main` es la que sale a internet. Tú aceptas los cambios antes de que lleguen a `main`.
+La rama `main` es la que sale a internet.
+
+GitHub no dejó proteger `main` en este repositorio privado (la cuenta gratuita responde que no puede). Por eso, cuando invites a alguien, no le des permiso de administrador. Si le das escritura, esa persona puede publicar directo en `main`. Lo más seguro en este plan es que te envíe los cambios y tú los pongas en `main`.
 
 ## Si alguien más va a editar el sitio
 
