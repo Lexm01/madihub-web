@@ -20,6 +20,9 @@ El contacto es un enlace de correo. No hace falta la clave de Brevo.
 
 ## Cómo se publica
 
+Los pasos que faltan, en el panel de Cloudflare, están en `PUBLICAR.md`.
+
+
 Cloudflare Pages, proyecto `madihub-web`, conectado a este repositorio.
 La rama `main` es la que sale a internet.
 
