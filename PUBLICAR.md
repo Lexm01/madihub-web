@@ -15,14 +15,10 @@ Se subió la carpeta del Escritorio `madihub-web-publico` (solo los cinco archiv
 
 El archivo `wrangler.jsonc` usa el nombre `madihub-web`. Tiene que coincidir con el proyecto de Cloudflare. Si lo dejas distinto, un despliegue crea otro proyecto.
 
-GitHub todavía no está conectado. La página salió por una subida manual. Para que publique sola, en el proyecto: Settings → Builds → el botón negro GitHub.
+GitHub ya está conectado. En Settings → Builds se ve el repositorio `madihub-web`, la rama `main`, el comando de compilación vacío y la publicación `npx wrangler deploy`. Cloudflare solo tiene permiso sobre `madihub-web`. No ve `QUEDAMOS` ni el resto de repositorios.
 
-1. Entra en GitHub como Lexm01. Escribe tú la contraseña. No uses «Continue with Google».
-2. Autoriza solo el repositorio `madihub-web`. No elijas `QUEDAMOS` ni «todos los repositorios».
-3. Rama de producción: `main`.
-4. Sin comando de compilación. El comando de publicación se queda en `npx wrangler deploy`.
-5. No pulses GitLab, Origin, Create token ni Delete.
+Cuando aceptas un cambio en `main`, Cloudflare publica solo en `madihub.com`. Un cambio que todavía no aceptaste no sale en esa dirección.
 
-Cuando conectes GitHub y aceptes un cambio en `main`, Cloudflare publica solo en `madihub.com`. Un cambio que todavía no aceptaste no sale en esa dirección.
+Si algún día hay que volver a conectar, entra como Lexm01, escribe tú la contraseña y no uses «Continue with Google». Autoriza solo `madihub-web`. No elijas `QUEDAMOS` ni «todos los repositorios». No pulses GitLab, Origin, Create token ni Delete.
 
 `madihub.app` no se usa para esta página. El registro TXT de Brevo que ya está en `madihub.com` no se borra.
