@@ -13,12 +13,15 @@ Se subió la carpeta del Escritorio `madihub-web-publico` (solo los cinco archiv
 
 ## Si cambias un texto
 
-GitHub todavía no publica solo. Para que un cambio se vea en la web hay que volver a subir esos archivos en Cloudflare, en el mismo proyecto, con «New deployment».
+El archivo `wrangler.jsonc` usa el nombre `aged-snow-af8a`. Tiene que coincidir con el proyecto de Cloudflare. Si no, la publicación falla.
 
-Cuando quieras que GitHub publique solo:
+En el proyecto, Settings → Builds → Connect:
 
 1. Entra en GitHub como Lexm01.
-2. En Cloudflare, conecta solo el repositorio `madihub-web`. No elijas `QUEDAMOS`.
-3. Rama `main`. Sin comando de compilación. Carpeta de salida: `/`.
+2. Autoriza solo el repositorio `madihub-web`. No elijas `QUEDAMOS` ni «todos los repositorios».
+3. Rama de producción: `main`.
+4. Sin comando de compilación. El comando de publicación se queda en `npx wrangler deploy`.
+
+Cuando tú aceptas un cambio en `main`, Cloudflare publica solo en `madihub.com`. Un cambio que todavía no aceptaste no sale en esa dirección.
 
 `madihub.app` no se usa para esta página. El registro TXT de Brevo que ya está en `madihub.com` no se borra.
