@@ -2,11 +2,9 @@
 
 El sitio ya está en GitHub: https://github.com/Lexm01/madihub-web
 
-Falta conectarlo a Cloudflare. En el navegador, Cloudflare pidió la contraseña. No la tengo, y no la voy a escribir. Con Google, GitHub ofreció crear una cuenta nueva: se cerró esa pestaña y no se creó.
+Falta conectarlo a Cloudflare. Hay que hacerlo en Brave (el león naranja de la barra). Edge no tiene la sesión. En Brave, Cloudflare también pide la contraseña: el correo ya está escrito y Brave no tiene la clave guardada. No la escribo yo.
 
-Haz esto tú, con la cuenta de Cloudflare que ya tiene los dominios.
-
-1. Entra a https://dash.cloudflare.com e inicia sesión.
+1. En la pestaña de Brave que ya está en «Sign in to Cloudflare», escribe la contraseña y pulsa Sign in.
 2. Arriba, Workers y Pages → Crear → Pages → Conectar con Git.
 3. Autoriza GitHub y elige solo el repositorio `madihub-web`. No elijas `QUEDAMOS`.
 4. Nombre del proyecto: `madihub-web`. Rama de producción: `main`.
