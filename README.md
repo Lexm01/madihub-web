@@ -28,7 +28,7 @@ El repositorio es público. En la cuenta gratuita de GitHub, solo así se puede 
 
 ## Si alguien más va a editar el sitio
 
-1. Antes, activa la verificación en dos pasos en GitHub, Cloudflare, Supabase y Brevo. Los pasos están en `CUENTAS.md`.
+1. La verificación en dos pasos ya está activada en GitHub, Cloudflare, Supabase y Brevo. Los pasos siguen en `CUENTAS.md`.
 2. Esa persona usa su propia cuenta de GitHub.
 3. La invitas solo a este repositorio, con permiso de escritura, no como administradora.
 4. No la invites al repositorio `QUEDAMOS`.

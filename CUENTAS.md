@@ -1,5 +1,7 @@
 # Verificación en dos pasos
 
+El dueño confirmó el 8 de diciembre de 2026 que ya está activada en GitHub, Cloudflare, Supabase y Brevo. Los pasos de abajo se quedan por si hay que revisarla.
+
 Hazlo tú, en tus cuentas, antes de invitar a alguien. Nadie más puede activarla por ti: cada servicio pide un código de tu teléfono y te muestra códigos de respaldo. Guarda esos códigos en un lugar que solo tú abras.
 
 No le pases esos códigos a la persona que va a editar el sitio.
