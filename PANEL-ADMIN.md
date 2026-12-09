@@ -4,7 +4,7 @@ Este repositorio no lleva el panel. No se crea otro repositorio todavía.
 
 Cuando de verdad haga falta un panel web, será otro proyecto, con estas reglas:
 
-- Repositorio privado distinto, tampoco el de la app (`QUEDAMOS`).
+- Repositorio privado distinto, tampoco el de la app (`madihub-app`).
 - Dirección prevista: `admin.madihub.app`.
 - Cloudflare Access delante: la página pide un correo autorizado antes de mostrarse. No queda abierta en internet.
 - Entra con una cuenta de administrador, igual que el administrador del celular. La clave secreta `service_role` no va en el navegador.
